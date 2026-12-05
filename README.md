@@ -1,10 +1,7 @@
-## Systems engineer working at the intersection of **AI inference infrastructure** and **safety-critical embedded systems**.
+## systems guy at the intersection of **AI inference infra** & **safety-critical embedded platforms**
 
-Currently a final year EE undergrad at MIT Manipal - published in **Springer Nature** (2026), **IEEE VTC** (2026), and 3 provisional patents through MAHE/DGIP.
-
-Helping humans get Employed @ [Guaq AI](https://jobs.guaqai.me)
-
----
+currently a final year EE undergrad at MIT Manipal - published in **Springer Nature** (2026), **IEEE VTC** (2026), with 3 patent filings (more otw)
+helping humans get [employed by guaq ai](https://jobs.guaqai.me)
 
 ## Research & IP
 
@@ -13,8 +10,6 @@ Helping humans get Employed @ [Guaq AI](https://jobs.guaqai.me)
 | 📄 | **Springer Nature** — [Technical Validation of a Multimodal Emotion-Adaptive Biofeedback System for Autonomic Regulation](https://doi.org/10.1038/s41598-026-46105-9) · *Scientific Reports, Apr 2026* |
 | 📄 | **IEEE VTC 2026** — [Physics-Informed Stochastic Receding Horizon Control for Autonomous Energy Management in Solar Racing](https://bit.ly/vtc2026-solarev) · *Accepted Apr 2026* |
 | 🔒 | **3 provisional patents** via MAHE/DGIP — adaptive EV interface (202541050036), long-range EV telemetry (202541064383), robotic PV array maintenance (202541079610) |
-
----
 
 ## Stack
 
@@ -27,8 +22,6 @@ Embedded        STM32H7 · FreeRTOS · TouchGFX · CAN · MISRA C/C++ · Verilog
 Cloud           AWS (ECS, Fargate, Lambda) · GCP (Cloud Run, Vertex AI) · Kubernetes
 ```
 
----
-
 ## Current Areas
 
 - **AI inference** - speculative decoding, scheduler preemption, MoE simulation, KV cache optimization
@@ -36,10 +29,8 @@ Cloud           AWS (ECS, Fargate, Lambda) · GCP (Cloud Run, Vertex AI) · Kube
 - **Safety-critical firmware** - Cortex-M7 ECU, FreeRTOS, CAN bus, race strategy digital twin
 - **Agentic platform primitives** - multi-tenant auth, metering, tool integration, observability
 
----
-
 ## Contact
 
-📧 [pulkit.talks@gmail.com](mailto:pulkit.talks@gmail.com) · [edu](mailto:pulkit.kumar@learner.manipal.edu)  
+📧 [pulkit.talks@gmail.com](mailto:pulkit.talks@gmail.com) · [pulkit.mitmpl2023@learner.manipal.edu](mailto:pulkit.mitmpl2023@learner.manipal.edu)  
 🌐 [buddywhitman.vercel.app](https://buddywhitman.vercel.app) · [LinkedIn](https://linkedin.com/in/buddywhitman) · [ORC**i**D](https://orcid.org/0000-0003-4078-1780)  
 💬 Discord: `buddywhitman`
