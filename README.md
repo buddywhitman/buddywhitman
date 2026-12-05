@@ -2,7 +2,7 @@
 
 Currently a final year EE undergrad at MIT Manipal - published in **Springer Nature** (2026), **IEEE VTC** (2026), and 3 provisional patents through MAHE/DGIP.
 
-Building **multilingual voice AI** @ [Fettle](https://letsfettle.com) · **solar racing EV firmware** @ [SolarMobil](https://solarmobilmanipal.org) · **agentic B2B SaaS** @ [Guaq AI](https://guaqai.me)
+Helping humans get Employed @ [Guaq AI](https://jobs.guaqai.me)
 
 ---
 
