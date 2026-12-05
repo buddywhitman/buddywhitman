@@ -1,6 +1,6 @@
-## systems guy at the intersection of **AI inference infra** & **safety-critical embedded platforms**
+## systems guy at the intersection of **AI inference infra** & **safety-critical embedded tech**
 
-currently a final year EE undergrad at MIT Manipal - published in **Springer Nature** (2026), **IEEE VTC** (2026), with 3 patent filings (more otw)
+currently a final year EE undergrad at MIT Manipal - published in **Springer Nature** (2026), **IEEE VTC** (2026), with 3 patent filings
 helping humans get [employed by guaq ai](https://jobs.guaqai.me)
 
 ## Research & IP
