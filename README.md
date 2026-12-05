@@ -8,8 +8,8 @@ helping humans get [employed by guaq ai](https://jobs.guaqai.me)
 
 | | |
 |---|---|
-| 📄 | **Springer Nature** - [Technical Validation of a Multimodal Emotion-Adaptive Biofeedback System for Autonomic Regulation](https://doi.org/10.1038/s41598-026-46105-9) · *Scientific Reports, Apr 2026* |
-| 📄 | **IEEE VTC 2026** - [Physics-Informed Stochastic Receding Horizon Control for Autonomous Energy Management in Solar Racing](https://bit.ly/vtc2026-solarev) · *Accepted Apr 2026* |
+| 📄 | **Springer Nature** - [Technical Validation of a Multimodal Emotion-Adaptive Biofeedback System for Autonomic Regulation](https://doi.org/10.1038/s41598-026-46105-9) *Scientific Reports, Apr 2026* |
+| 📄 | **IEEE VTC 2026** - [Physics-Informed Stochastic Receding Horizon Control for Autonomous Energy Management in Solar Racing](https://vtc2026spring.trackchair.com/paper/47987) *Accepted Apr 2026* |
 | 🔒 | **3 provisional patents** via MAHE - adaptive EV interface (202541050036), long-range EV telemetry (202541064383), robotic PV array maintenance (202541079610) |
 
 ## Stack
