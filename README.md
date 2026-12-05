@@ -1,6 +1,6 @@
 ## Systems engineer working at the intersection of **AI inference infrastructure** and **safety-critical embedded systems**.
 
-Currently a final year EE undergrad at MIT Manipal - published in **Springer Nature Q1** (2026), **IEEE VTC** (2026), and 3 provisional patents through MAHE/DGIP.
+Currently a final year EE undergrad at MIT Manipal - published in **Springer Nature** (2026), **IEEE VTC** (2026), and 3 provisional patents through MAHE/DGIP.
 
 Building **multilingual voice AI** @ [Fettle](https://letsfettle.com) · **solar racing EV firmware** @ [SolarMobil](https://solarmobilmanipal.org) · **agentic B2B SaaS** @ [Guaq AI](https://guaqai.me)
 
@@ -10,7 +10,7 @@ Building **multilingual voice AI** @ [Fettle](https://letsfettle.com) · **solar
 
 | | |
 |---|---|
-| 📄 | **Springer Nature Q1** — [Technical Validation of a Multimodal Emotion-Adaptive Biofeedback System for Autonomic Regulation](https://doi.org/10.1038/s41598-026-46105-9) · *Scientific Reports, Apr 2026* |
+| 📄 | **Springer Nature** — [Technical Validation of a Multimodal Emotion-Adaptive Biofeedback System for Autonomic Regulation](https://doi.org/10.1038/s41598-026-46105-9) · *Scientific Reports, Apr 2026* |
 | 📄 | **IEEE VTC 2026** — [Physics-Informed Stochastic Receding Horizon Control for Autonomous Energy Management in Solar Racing](https://bit.ly/vtc2026-solarev) · *Accepted Apr 2026* |
 | 🔒 | **3 provisional patents** via MAHE/DGIP — adaptive EV interface (202541050036), long-range EV telemetry (202541064383), robotic solar panel cleaning (202541079610) |
 
