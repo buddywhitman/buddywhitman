@@ -6,7 +6,6 @@ currently a final year EE undergrad at MIT Manipal - published in Springer Natur
 
 | | |
 |---|---|
-
 | 📄 | **Springer Nature** - [Autonomic Regulation and Stress in Young Adults: An Exploratory Pilot Randomized Controlled Intervention Study](https://doi.org/10.1007/s10484-026-09816-3) *Applied Psychophysiology and Biofeedback, Apr 2026* |
 | 📄 | **Springer Nature** - [Technical Validation of a Multimodal Emotion-Adaptive Biofeedback System for Autonomic Regulation](https://doi.org/10.1038/s41598-026-46105-9) *Scientific Reports, Apr 2026* |
 | 📄 | **IEEE** - [Physics-Informed Stochastic Receding Horizon Control for Autonomous Energy Management in Solar Racing](https://vtc2026spring.trackchair.com/paper/47987) *Vehicular Technology Conference, Accepted Apr 2026* |
