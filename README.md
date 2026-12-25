@@ -1,6 +1,8 @@
 ## exploring the intersection of AI research & safety-critical embedded systems
 
-currently a final year EE undergrad at MIT Manipal - published in Springer Nature and IEEE VTC, with 3 Indian patents filed. helping humans get [employed by guaq ai](https://jobs.guaqai.me)
+currently a final year EE undergrad at MIT Manipal - published in Springer Nature and IEEE VTC, with 3 Indian patents filed. 
+
+helping humans get [employed by guaq ai](https://jobs.guaqai.me)
 
 ## Research & IP
 
@@ -14,7 +16,7 @@ currently a final year EE undergrad at MIT Manipal - published in Springer Natur
 ## Stack
 
 ```
-AI/Inference    vLLM · SGLang · PyTorch · veRL · nccl · trl · Triton · CUDA · nvlink
+AI/Inference    vLLM · SGLang · PyTorch FSDP2 · veRL · nccl · trl · Triton · Megatron
 Voice/RT        LiveKit · SIP/PSTN · WebSockets · Whisper · multilingual · VoIP
 Backend         FastAPI · Django · Spring Boot · Redis · Kafka · PostgreSQL · ClickHouse
 Platform        Lago · Clerk · PostHog · Cloudflare · Prometheus · Grafana · Axiom
@@ -24,9 +26,9 @@ Cloud           AWS (ECS, Fargate, Lambda) · GCP (Cloud Run, Vertex AI) · Kube
 
 ## Current Areas
 
-- **AI inference** - speculative decoding, scheduler preemption, MoE simulation, KV cache optimization, RLAF
+- **AI inference** - speculative decoding, MoE sim, FP8 stability, KV cache offloading, RLAF, tensor parallelism
 - **Voice AI infrastructure** - multilingual hospital workflow agents, SIP orchestration, inference pooling  
-- **Safety-critical firmware** - Cortex-M7, VxWorks, SLAM, ROS2, CAN bus, race strategy digital twin, avionics
+- **Safety-critical firmware** - Cortex-M7, VxWorks, ARINC 653, ODD monitoring DDT fallback, EV digital twin
 - **Agentic platform primitives** - multi-tenant auth, metering, tool integration, observability, A2P, x42
 
 ## Contact
