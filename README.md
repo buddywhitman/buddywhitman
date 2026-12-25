@@ -2,7 +2,7 @@
 
 currently a final year EE undergrad at MIT Manipal - published in Springer Nature and IEEE VTC, with 3 Indian patents filed. 
 
-helping humans get [employed by guaq ai](https://jobs.guaqai.me)
+helping humans get [employed](https://jobs.guaqai.me) at guaq
 
 ## Research & IP
 
